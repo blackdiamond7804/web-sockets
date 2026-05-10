@@ -3,7 +3,6 @@ from flask_socketio import SocketIO, emit, send
 from flask_socketio import join_room, leave_room
 import uuid
 from flask_cors import CORS
-# Necesario para importar request
 from flask import request
 
 # Inicializar la app Flask
